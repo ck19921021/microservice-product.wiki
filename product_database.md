@@ -8,5 +8,5 @@
 * price
 * rate
 * period
-* contract_content
+* contract_id
 * transaction_fee
