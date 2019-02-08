@@ -10,3 +10,4 @@
 * period
 * contract_id
 * transaction_fee
+* use_status
