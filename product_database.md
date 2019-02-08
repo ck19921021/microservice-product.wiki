@@ -9,4 +9,4 @@
 * rate
 * period
 * contract_id
-* platform_id
+* transaction_fee
