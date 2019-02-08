@@ -8,3 +8,4 @@
 * price
 * rate
 * period
+* contract_id
