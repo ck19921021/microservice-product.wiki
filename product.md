@@ -1,0 +1,10 @@
+product
+id
+uuid
+create_time
+last_update_time
+name
+description 
+price
+rate
+period
